@@ -1,6 +1,6 @@
 ## What is tabular mapping?
 
-[Dataverse](https://dataverse.harvard.edu/) tabular files containing geospatial information*  may be mapped via the publicly available [WorldMap application](http://worldmap.harvard.edu/) maintained by [Harvard University's Center for Geographic Analysis](http://gis.harvard.edu/).
+[Dataverse](https://dataverse.harvard.edu/) tabular files containing geospatial information*  may be mapped via the publicly available [WorldMap platform](http://worldmap.harvard.edu/) maintained by [Harvard University's Center for Geographic Analysis](http://gis.harvard.edu/).
   - * Examples of geospatial information include latitude/longitude coordinates, census tracts, zip codes, Boston election wards, etc
 
 ## How does a Dataverse file become "mappable"?
@@ -53,10 +53,25 @@ Below are screen shots illustrating this mapping process:
 
 ### 6. View Results.  
 
-This example shows a map as well as an error that one of the rows did ~not~ map
+This example shows a map as well as an error that one of the rows did __not__ map
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-6-map-made.png|view map]]
 
+## What happens when a map is created?
+
+Once a map is created:
+  - It exists on the [WorldMap platform](http://worldmap.harvard.edu/) and may be viewed there--with all of the WorldMap capabilities
+  - Dataverse will contain a preview of the map and links to the larger version on WorldMap
+
+### Styling the Map
+
+At this point, you may either return to the Dataverse or "Style the Map" based on applying Classification methods.
+
+### Removing the map
+
+The map may be deleted at any time.  If you are on Dataverse, click "Map Data" and click the "Delete Map" button on the lower right:
+
+This completely removes the map and underlying data from the WorldMap platform.
 
 
  
