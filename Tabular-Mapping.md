@@ -7,11 +7,11 @@
 
 Three conditions must be met for a Dataverse file to become mappable:
 
-### 1.  The Dataverse identifies a file as being tabular
+### A.  The Dataverse identifies a file as being tabular
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/1-tabular-data.png|tabular]]
-### 2.  As a user, add a "Geospatial" Tag for the file
+### B.  As a user, add a "Geospatial" Tag for the file
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/2-geospatial-tag.png|geospatial tag]]
-### 3. At this point, a "Map Data" button appears.  
+### C. At this point, a "Map Data" button appears.  
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/3-map-data.png|3 publish]]
 
 ## Making the map (clicking "Map Data")
@@ -31,27 +31,27 @@ To make a map, these two things are joined together:
 
 Below are screen shots illustrating this mapping process:
 
-### 1. Once "Map Data" is pressed, the user is brought to the following page:
+### A. Once "Map Data" is pressed, the user is brought to the following page:
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-1-geoconnect.png|geoconnect]]
 
-### 2. Choose a **Geospatial Data Type**  
+### B. Choose a **Geospatial Data Type**  
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-2-type.png|type]]
 
-### 3. Choose from the list of **WorldMap Layers** available for the chosen **Geospatial Data Type**
+### C. Choose from the list of **WorldMap Layers** available for the chosen **Geospatial Data Type**
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-3-layers.png|layer]]
 
-### 4. Choose a column to match the WorldMap layer
+### D. Choose a column to match the WorldMap layer
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-4-choose-col.png|choose column]]
 
-### 5. Submit the data for mapping!
+### E. Submit the data for mapping!
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-5-submit-info.png|submit]]
 
-### 6. View Results.  This example shows a map as well as an error that one of the rows did ~not~ map
+### F. View Results.  This example shows a map as well as an error that one of the rows did ~not~ map
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-6-map-made.png|view map]]
 
