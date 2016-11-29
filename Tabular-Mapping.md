@@ -51,7 +51,9 @@ Below are screen shots illustrating this mapping process:
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-5-submit-info.png|submit]]
 
-### 6. View Results.  This example shows a map as well as an error that one of the rows did ~not~ map
+### 6. View Results.  
+
+This example shows a map as well as an error that one of the rows did ~not~ map
 
 [[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-6-map-made.png|view map]]
 
