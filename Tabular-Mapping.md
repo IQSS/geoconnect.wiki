@@ -25,15 +25,24 @@ If your tabular file contains latitude and longitude columns, they may be direct
 To make a map, these two things are joined together:
 
 1. Geospatial column(s) from your Dataverse tabular file
+  -  e.g., Dataverse tabular file has a census tract column
 1. WorldMap "target layer" that contains the same geospatial information
-
-Example:
-  1. Dataverse tabular file has a census tract column
-  1. The WorldMap has a "target layer" containing census tract
+  - The WorldMap has a "target layer" containing census tract
 
 Below are screen shots illustrating this mapping process:
 
+1. Once "Map Data" is pressed, the user is brought to the following page:
 
-The WorldMap contains "target map layers" that may be j
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-1-geoconnect.png|geoconnect]]
+
+2. Choose a **Geospatial Data Type**  
+
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-2-type.png|type]]
+
+3. Choose from the list of **WorldMap Layers** available for the chosen **Geospatial Data Type**
+
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/tab-3-layers.png|layer]]
+
+
 
  
