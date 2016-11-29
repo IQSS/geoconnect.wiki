@@ -12,5 +12,26 @@ Three conditions must be met for a Dataverse file to become mappable:
   - Once the this is done, a "Map Data" button appears but it isn't active until the next step. 
 3.  The file is published.  
 
+## Making a map
+
+### Latitude/Longitude
+
+If your tabular file contains latitude and longitude columns, they may be directly mapped
+
+### Other Geospatial Identifiers (census tracts, zip codes, Boston election wards, etc)
+
+To make a map, these two things are joined together:
+
+1. Geospatial column(s) from your Dataverse tabular file
+1. WorldMap "target layer" that contains the same geospatial information
+
+Example:
+  1. Dataverse tabular file has a census tract column
+  1. The WorldMap has a "target layer" containing census tract
+
+Below are screen shots illustrating this mapping process:
+
+
+The WorldMap contains "target map layers" that may be j
 
  
