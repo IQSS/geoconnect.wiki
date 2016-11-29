@@ -8,9 +8,12 @@
 Three conditions must be met for a Dataverse file to become mappable:
 
 1.  The Dataverse identifies a file as being tabular
-2.  As a user, you add a "Geospatial" Tag
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/1-tabular-data.png|tabular]]
+2.  As a user, add a "Geospatial" Tag
   - Once the this is done, a "Map Data" button appears but it isn't active until the next step. 
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/2-geospatial-tag.png|geospatial tag]]
 3.  The file is published.  
+[[https://github.com/IQSS/geoconnect/blob/master/docs/images/3-map-data.png|3 publish]]
 
 ## Making a map
 
