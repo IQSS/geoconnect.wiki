@@ -1,9 +1,9 @@
-## What is tabular mapping?
+## I. What is tabular mapping?
 
 [Dataverse](https://dataverse.harvard.edu/) tabular files containing geospatial information*  may be mapped via the publicly available [WorldMap application](http://worldmap.harvard.edu/) maintained by [Harvard University's Center for Geographic Analysis](http://gis.harvard.edu/).
   - * Examples of geospatial information include latitude/longitude coordinates, census tracts, zip codes, Boston election wards, etc
 
-## How does a Dataverse file become "mappable"?
+## II. How does a Dataverse file become "mappable"?
 
 Three conditions must be met for a Dataverse file to become mappable:
 
