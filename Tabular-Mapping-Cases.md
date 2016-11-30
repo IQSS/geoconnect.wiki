@@ -12,16 +12,19 @@
   1. Converts the tabular file into a new Postgres table.  (A Datatable object within WorldMap)
   1. Attempts a SQL join between the new Postgres table and the existing Layer
 
-### In some cases, a Dataverse join will need formatting--most often in the case of adding leading zeros. 
+### In some cases, a Dataverse join column will need formatting
+
+Most often, this is in the case of the JoinTarget requiring leading zeros. 
 
 For example:
-  - The tabular file contains a 5-digit zip code columm, but the leading leading zeros have been lost.  
+  - The Dataverse tabular file contains a 5-digit zip code column, but the leading leading zeros have been lost.  
     - e.g. "2476" instead of "02476"
   - The WorldMap JoinTarget specifies zero-padding and a length of 5--for a 5-digit zip code
 
 In the example above, before sending the file to WorldMap, Geoconnect will take the following actions:
-  - Creates a new "formatted" column consisting of zero padded zip code values
-  - Designates this new formatted column as the join column
+  - Create a new "formatted" column consisting of zero padded zip code values.  
+    - e.g. In the new column, "2476" is converted to "02476"
+  - Designate this new formatted column as the join column
 
 ### When Geoconnect formats a column
 
