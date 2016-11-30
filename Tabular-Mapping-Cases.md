@@ -26,7 +26,7 @@ In the example above, before sending the file to WorldMap, Geoconnect will take 
 ### When Geoconnect formats a column
 
 |#|DV Tabular File - Column Type|WorldMap layer - Column Type|Target Layer is Zero Padded?|Geoconnect Action|
----|---|:---:|:---:|:---:|---
+---|:---:|:---:|:---:|:---:|---
 |1|Numeric|String|no|Convert numeric to character--make it a string|
 |2|Numeric|String|Yes|Convert numeric to character, Adding leading zeros to JoinTarget specified length|
 |3|String|String|no|No Action|
