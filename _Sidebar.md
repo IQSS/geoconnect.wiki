@@ -1,5 +1,6 @@
 - Mapping Dataverse Files
   - Shapefile and GEOTIFF mapping
   - [Tabular Mapping](https://github.com/IQSS/geoconnect/wiki/Tabular-Mapping)
+    - [Geoconnect Column Formatting](https://github.com/IQSS/geoconnect/wiki/Geoconnect-Column-Formatting)
 - Technical Notes
   - [Configuring Dataverse for Geoconnect](https://github.com/IQSS/geoconnect/wiki/Configuring-Your-Dataverse-for-Geoconnect)
