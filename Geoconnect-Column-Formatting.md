@@ -1,4 +1,25 @@
-(DV = Dataverse)
+_Note: "DV" = "Dataverse"_
+
+---
+
+In several cases, Geoconnect will add a formatted column to the Dataverse file before sending it to the WorldMap for visualization.  In these cases:
+  - The file on Dataverse _is not changed_.  
+  - However, the WorldMap will have a copy of the Dataverse data* _with the extra, formatted column_
+    - The tabular file is converted to a Postgres table.
+
+## When Geoconnect Adds a "Formatted" Column
+
+
+|#|DV Tabular File - Column Type|WorldMap layer - Column Type|Target Layer is Zero Padded?|Geoconnect Action|
+---|:---:|:---:|:---:|---|
+|1|Numeric|String|No|**Add formatted column**. Convert numeric to character--make it a string|
+|2|Numeric|String|**Yes**|**Add formatted column**. Convert numeric to character. Add leading zeros to JoinTarget specified length|
+|3|String|String|No|No Action|
+|4|String|String|**Yes**|**Add formatted column**. Add leading zeros to JoinTarget specified length|
+|5|String|Numeric|not applicable|No Action (currently)|
+|6|Numeric|Numeric|not applicable|No Action|
+
+## Background 
 
 ### When mapping a tabular file GeoConnect sends the following information to WorldMap:
   1. DV Tabular File
@@ -26,13 +47,3 @@ In the example above, before sending the file to WorldMap, Geoconnect will take 
     - e.g. In the new column, "2476" is converted to "02476"
   - Designate this new formatted column as the join column
 
-### When Geoconnect formats a column
-
-|#|DV Tabular File - Column Type|WorldMap layer - Column Type|Target Layer is Zero Padded?|Geoconnect Action|
----|:---:|:---:|:---:|---|
-|1|Numeric|String|No|Convert numeric to character--make it a string|
-|2|Numeric|String|**Yes**|Convert numeric to character. Add leading zeros to JoinTarget specified length|
-|3|String|String|No|No Action|
-|4|String|String|**Yes**|Add leading zeros to JoinTarget specified length|
-|5|String|Numeric|not applicable|No Action (currently)|
-|6|Numeric|Numeric|not applicable|No Action|
