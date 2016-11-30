@@ -5,7 +5,7 @@ _Note: "DV" = "Dataverse"_
 In several cases, Geoconnect will add a formatted column to the Dataverse file before sending it to the WorldMap for visualization.  In these cases:
   - The file on Dataverse _is not changed_.  
   - However, the WorldMap will have a copy of the Dataverse data* _with the extra, formatted column_
-    - The tabular file is converted to a Postgres table.
+    - Within WorldMap, the tabular file is converted to a Postgres table.
 
 ## When Geoconnect Adds a "Formatted" Column
 
