@@ -34,5 +34,5 @@ In the example above, before sending the file to WorldMap, Geoconnect will take 
 |2|Numeric|String|**Yes**|Convert numeric to character. Add leading zeros to JoinTarget specified length|
 |3|String|String|No|No Action|
 |4|String|String|**Yes**|Add leading zeros to JoinTarget specified length|
-|5|String|Numeric|not applicable|__currently no action__|
-|6|Numeric|Numeric|not applicable|__currently no action__|
+|5|String|Numeric|not applicable|__currently__ No Action|
+|6|Numeric|Numeric|not applicable|No Action|
