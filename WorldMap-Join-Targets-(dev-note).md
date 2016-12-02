@@ -77,5 +77,16 @@ A JSON description of these CGA curated **JoinTargets** may be retrieved via API
 }
 ```
 
+## How Geoconnect utilizes this info
 
-## and how Geoconnect utilizes this info.
+When a user attempts to map a tabular file, the application looks in the Geoconnect database for JoinTargetInformation.  If this information is more than 10 minutes* old, the application will retrieve fresh information and save it to the db.  
+(* change the timing via the variable ```JOIN_TARGET_UPDATE_TIME```)
+
+This JoinTarget info is used to populate HTML forms used to match a tabular file column to a JoinTarget column.  Once a JoinTarget is chosen, the JoinTarget id is an essential piece of information used to make an API call to the WorldMap and attempt to map the file.
+
+The Geoconnect code for calling the API endpoint is here:
+
+  - https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/dataverse_layer_services.py#L282
+    - In case the line changes:
+       - Go to https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/dataverse_layer_services.py
+       - Search for ```def get_join_targets()```
