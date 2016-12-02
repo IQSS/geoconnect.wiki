@@ -84,12 +84,12 @@ When a user attempts to map a tabular file, the application looks in the Geoconn
 
 This JoinTarget info is used to populate HTML forms used to match a tabular file column to a JoinTarget column.  Once a JoinTarget is chosen, the JoinTarget id is an essential piece of information used to make an API call to the WorldMap and attempt to map the file.
 
-### Code for calling the API endpoint
+### Geoconnect Code for calling the API endpoint
 
   - https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/dataverse_layer_services.py#L282
   - If link above has wrong line, search for ```def get_join_targets()```
 
-### Code for saving the JoinTargetInformation 
+### Geoconnect Code for saving the JoinTargetInformation 
 
    - https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/utils.py#L11
    - If link above has wrong line, search for ```def get_latest_jointarget_information()```
