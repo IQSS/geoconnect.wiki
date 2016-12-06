@@ -57,11 +57,11 @@ All expected values in template and sub-templates:
   1. ```gis_tabular/map_result_message.html```
     - expected values:
       1. worldmap_layerinfo
-    - For a Join Layer
+    - For a **Join Layer**:
       - Reads sub-template: ```gis_tabular/map_message_join.html```
       - Expected values:
         1. core_data (worldmap_layerinfo.core_data)
-    - For a Lat/Lng layer:
+    - For a **Lat/Lng layer**:
       - Reads sub-template: ```gis_tabular/map_message_lat_lng.html```
       - Expected values:
         1. core_data (worldmap_layerinfo.core_data)
