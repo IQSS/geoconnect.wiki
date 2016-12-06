@@ -70,28 +70,11 @@ This is to ensure that a shapefile set remains intact--individual files are not 
 - subway_line.zip  (contains shapefile set #2: subway_line.shp, subway_line.shx, subway_line.prj, subway_line.dbf)
 ```			
 
-For two "final" shapefile sets, ```bicycles.zip``` and ```subway_line.zip```, the mimetype is zipped shapfile
+For two "final" shapefile sets, ```bicycles.zip``` and ```subway_line.zip```, a new mimetype is used:
 
-
-+ mimetype: "shapefile"; isType("shapefile") -> true
-+ metadata block: 
-```json
-[{ "filename" : "bicycles.shp", "filesize" : 48596 }, { "filename" : "bicycles.shx", "filesize" :  13956 } ... etc ... ]
-```
-
-```
-- bicycles.txt  (separate, not part of a shapefile set)
-- the_bikes.md  (separate, not part of a shapefile set)
-- readme.txt  (separate, not part of a shapefile set)
-- subway_line.zip  (contains shapefile set #2: subway_line.shp, subway_line.shx, subway_line.prj, subway_line.dbf)
-```
-
-+ mimetype: "shapefile"; isType("shapefile") -> true	
-+ metadata block: 
-```json
-[{ "filename" : "subway_line.shp", "filesize" : 78526 }, { "filename" : "subway_line.shx", "filesize" :  956 } ... etc ... ]```
-
-
+  - **Mimetype**: ```application/zipped-shapefile```
+  - **Text for user**: "Shapefile as ZIP Archive"
+![Mimetype text](https://github.com/IQSS/geoconnect/blob/3047-bug/docs/images/shp-mime1.png)
 
 
 
