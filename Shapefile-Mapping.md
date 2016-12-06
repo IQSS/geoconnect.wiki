@@ -54,11 +54,12 @@ A file named ```bikes_and_subways.zip``` is uploaded to the Dataverse. This .zip
 ### 1b: Dataverse unzips and re-zips files 
 
 Upon ingest, Dataverse unpacks the file ```bikes_and_subways.zip```.  Upon recognizing the shapefile sets, it groups those files together into new .zip files:
-  - The files making up shapefile set #1 become a new .zip;
-  - files making up shapefile set #2 will become a new .zip. etc.  
+  - The files making up the "bicycles" shapefile become a new .zip
+  - files making up the "subway_line" shapefile will become a new .zip
   - The remaining files  will stay as the are.
 
-This is to ensure that a shapefile set remains intact--individual files are not deleted from a set, etc.
+To ensure that a shapefile set remains intact--individual files such as ```bicycles.sbn``` are kept in the set--even though they are not used for mapping.
+
 
 ### 1c: Dataverse final file listing
 
