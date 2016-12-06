@@ -7,3 +7,4 @@
 - Technical Notes
   - [Configuring Dataverse for Geoconnect](https://github.com/IQSS/geoconnect/wiki/Configuring-Your-Dataverse-for-Geoconnect)
   - [Tabular Templates](https://github.com/IQSS/geoconnect/wiki/Tabular-Templates)
+  - [Shapefile Templates](https://github.com/IQSS/geoconnect/wiki/Shapefile-Templates)
