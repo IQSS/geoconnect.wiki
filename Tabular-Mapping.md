@@ -1,4 +1,4 @@
-## What is tabular mapping?
+## What is Tabular Mapping?
 
 [Dataverse](https://dataverse.harvard.edu/) tabular files containing geospatial information*  may be mapped via the publicly available [WorldMap platform](http://worldmap.harvard.edu/) maintained by [Harvard University's Center for Geographic Analysis](http://gis.harvard.edu/).
   - * Examples of geospatial information include latitude/longitude coordinates, census tracts, zip codes, Boston election wards, etc
