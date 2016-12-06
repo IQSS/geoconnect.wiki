@@ -70,6 +70,9 @@ This is to ensure that a shapefile set remains intact--individual files are not 
 - subway_line.zip  (contains shapefile set #2: subway_line.shp, subway_line.shx, subway_line.prj, subway_line.dbf)
 ```			
 
+For two "final" shapefile sets, ```bicycles.zip``` and ```subway_line.zip```, the mimetype is zipped shapfile
+
+
 + mimetype: "shapefile"; isType("shapefile") -> true
 + metadata block: 
 ```json
