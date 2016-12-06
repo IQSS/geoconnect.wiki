@@ -17,6 +17,8 @@ wfsrequest.txt
 ```
 3. Dataverse repackages the components of the shapefile, leaving out non-zip pieces such as ```wfsrequest.txt```
 
+![rezipped shapefile](https://github.com/IQSS/geoconnect/blob/3047-bug/docs/images/shp-example-rezip.png)
+
     - ```Community_Health_Centers.zip.zip``` contains the files ```bicycles.shp```, ```bicycles.shx```, ```bicycles.dbf```, ```bicycles.prj```
     - The Dataverse recognizes ```bicycles.zip``` being a "Shapefile as ZIP Archive"
      - Note: This still holds true even if bicycles.zip contains other files: both shapefile-related and non shapefile-related.
