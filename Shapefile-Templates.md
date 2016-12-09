@@ -5,11 +5,11 @@
   - View: ```view_examine_dataset```
   - Template: ```view_01_examine_zip.html```
 
-### Basic view: view_02_single_shapefile.html
+### Basic view: view_shapefile_overview.html
 
 ### Pre-Mapping:
 
-file: ```view_02_single_shapefile.html```
+file: ```view_shapefile_overview.html```
 
 - Includes:
     - Title: ```view_02_main_panel_title.html```
@@ -19,7 +19,7 @@ file: ```view_02_single_shapefile.html```
 
 ### Post-Mapping/Classify
 
-file: ```view_02_single_shapefile.html```
+file: ```view_shapefile_overview.html```
 
 - Includes:
     - View/Classify: ```view_04_ajax_style_layer.html```
