@@ -25,6 +25,9 @@ For ingest and connecting to WorldMap 4 files are the minimum required:
 ```
 +  Upon recognition of the 4 required files, the dataverse will:
   * Group them _as well as any other relevant files into a shapefile set_
+    * Files with these extensions will be included in the shapefile set:
+      - ```"shp", "shx", "dbf", "prj", "sbn", "sbx", "fbn", "fbx", "ain", "aih", "ixs", "mxs", "atx", "cpg", "shp.xml"```  
+
   * Create a new .zip with "mimetype" as a shapefile.
   * The shapefile set will persist as this new .zip
   * Connected to this new set, a shapefile metadata block will be created containing file info: name, size, date
