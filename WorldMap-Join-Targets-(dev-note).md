@@ -86,10 +86,10 @@ This JoinTarget info is used to populate HTML forms used to match a tabular file
 
 ### Geoconnect Code for calling the API endpoint
 
-  - https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/dataverse_layer_services.py#L282
+  - https://github.com/IQSS/geoconnect/blob/master/gc_apps/worldmap_connect/dataverse_layer_services.py#L275
   - If link above has wrong line, search for ```def get_join_targets()```
 
 ### Geoconnect Code for saving the JoinTargetInformation 
 
-   - https://github.com/IQSS/geoconnect/blob/master/geoconnect/apps/worldmap_connect/utils.py#L11
+   - https://github.com/IQSS/geoconnect/blob/master/gc_apps/worldmap_connect/utils.py#L16
    - If link above has wrong line, search for ```def get_latest_jointarget_information()```
